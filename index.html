@@ -81,20 +81,6 @@
       "price": "0",
       "priceCurrency": "USD",
       "description": "Pinpoint, 2 horizons, all tools and skills"
-    },
-    {
-      "@type": "Offer",
-      "name": "Pro",
-      "price": "9.99",
-      "priceCurrency": "USD",
-      "description": "All 6 horizons, PDF export, saved plans — one-time"
-    },
-    {
-      "@type": "Offer",
-      "name": "Team",
-      "price": "29",
-      "priceCurrency": "USD",
-      "description": "Shared workspace, up to 5 seats — monthly"
     }
   ],
   "publisher": {
@@ -164,10 +150,10 @@
     },
     {
       "@type": "Question",
-      "name": "How does the waitlist work?",
+      "name": "How does the founding list work?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Drop your email, get a unique code. When Pro launches (slated Aug 2026), your code locks 50% off forever. First 500 only. No payment now. Cancel anytime."
+        "text": "Send your email to join. If you join before the first paid app opens, you are a founding member and get 10% extra on everything you buy, for life. We do not discount. No payment now."
       }
     },
     {
@@ -175,7 +161,7 @@
       "name": "What's the refund policy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pro: 14-day refund, no questions. Team: 90-day break clause, full refund of remaining months. If it doesn't deliver value, your money is yours."
+        "text": "One-time purchases: 14-day refund, no questions. Membership: cancel any time, and access runs to the end of the period. If it doesn't deliver value, your money is yours."
       }
     },
     {
@@ -207,7 +193,7 @@
       "name": "What if I lose internet mid-plan?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The full six-horizon plan loads in a single API call — once you see horizon one, all six are in your browser. Pro saves your last 5 plans locally for offline revisit."
+        "text": "The full six-horizon plan loads in a single API call — once you see horizon one, all six are in your browser. The membership saves your last 5 plans locally for offline revisit."
       }
     },
     {
@@ -5255,7 +5241,7 @@ body.light-mode .legal-block { background: rgba(0, 0, 0, 0.04); }
       <span class="process-num n4">04</span>
       <h4 class="process-title">Share & act</h4>
       <p class="process-desc">
-        Send your plan to yourself via WhatsApp or email. Copy the link. Come back anytime — your plan regenerates if you update your situation. <strong>Nothing is stored unless you choose to save it (Pro tier).</strong>
+        Send your plan to yourself via WhatsApp or email. Copy the link. Come back anytime — your plan regenerates if you update your situation. <strong>Nothing is stored unless you choose to save it (a paid feature, planned).</strong>
       </p>
       <span class="process-meta">↳ Forever yours</span>
     </div>
@@ -5303,11 +5289,11 @@ body.light-mode .legal-block { background: rgba(0, 0, 0, 0.04); }
   <div class="process-cta">
     <div class="process-cta-text">
       <h3>Ready to see your plan?</h3>
-      <p>First 500 waitlist users lock <strong>50% off forever</strong>. Free to start — no card.</p>
+      <p>Free to start — no card. Paid plans are planned: <strong>no discounts, 10% extra instead</strong>.</p>
     </div>
     <div class="process-cta-actions">
       <a href="#pinpoint" class="process-cta-btn primary">Build my plan free →</a>
-      <a href="#pricing" class="process-cta-btn">Get early access · 50% off</a>
+      <a href="#pricing" class="process-cta-btn">See planned prices</a>
     </div>
   </div>
 </section>
@@ -5316,23 +5302,23 @@ body.light-mode .legal-block { background: rgba(0, 0, 0, 0.04); }
 <section class="section" id="pricing">
   <div class="section-head">
     <div>
-      <a href="#pricing" class="eyebrow eyebrow-link"><span class="num">07</span><span>Pricing · Three tiers, no surprises</span></a>
-      <h2 class="section-h2" data-i18n="h2_pricing">Free forever. <span class="hlg">Pro one-time.</span> Team monthly.</h2>
+      <a href="#pricing" class="eyebrow eyebrow-link"><span class="num">07</span><span>Pricing · Reset 28 December 2026</span></a>
+      <h2 class="section-h2">Free today. <span class="hlg">New prices, planned.</span></h2>
     </div>
     <div class="section-head-right">
-      <span class="k">$0 · $9.99 · $29/MO</span>
-      <span>50% off via waitlist · forever</span>
+      <span class="k">US$0 · US$29 · US$39/MO</span>
+      <span>Planned · no discounts · 10% extra</span>
     </div>
   </div>
 
-  <!-- Waitlist banner -->
+  <!-- Founding list banner -->
   <div class="waitlist-banner">
     <div class="waitlist-banner-l">
-      <div class="lbl">🎁 Founding 500 spots</div>
-      <h3>Join the waitlist · 50% off forever.</h3>
-      <p>First 500 sign-ups lock in <strong>half-price for life</strong> on Pro and Team tiers. Cancel any time. Just like AAA's Phase 0 — risk on us, value on you.</p>
+      <div class="lbl">Founding members</div>
+      <h3>No discounts. 10% extra, for life.</h3>
+      <p>Join the list before the first paid app opens and you are a founding member. Founding members get <strong>10% extra on everything they buy, for life</strong>. No payment now.</p>
     </div>
-    <button id="waitlistBtn">Claim my spot →</button>
+    <button id="waitlistBtn">Join the founding list →</button>
   </div>
 
   <div class="pricing-grid">
@@ -5341,7 +5327,7 @@ body.light-mode .legal-block { background: rgba(0, 0, 0, 0.04); }
       <div class="tier-name">Free</div>
       <div class="tier-price">
         <span class="cur">$</span>0
-        <div class="per">forever · no card</div>
+        <div class="per">today · no card</div>
       </div>
       <div class="tier-tagline">Everything you need to know whether Pinpoint helps. No paywall on the core promise.</div>
       <ul class="tier-features">
@@ -5358,58 +5344,45 @@ body.light-mode .legal-block { background: rgba(0, 0, 0, 0.04); }
       <button class="tier-cta" data-cta-tier="free">Start free now →</button>
     </article>
 
-    <article class="tier featured">
-      <div class="tier-name">Pro</div>
+    <article class="tier">
+      <div class="tier-name">One plan, in full</div>
       <div class="tier-price">
-        <span class="cur">$</span>9.99
-        <div class="per">one-time · lifetime access</div>
+        <span class="cur">US$</span>29
+        <div class="per">planned · one-time</div>
       </div>
-      <div class="tier-tagline">Full 6-horizon plan, resume upload, PDF export, and save your plan privately. <strong>Waitlist: $4.99 forever.</strong></div>
+      <div class="tier-tagline">One use of one Library app. Here, that is one full Pinpoint plan. <strong>Pay for 10, get 11.</strong></div>
       <ul class="tier-features">
         <li>Everything in Free</li>
         <li>Pinpoint widget — <strong>all 6 horizons</strong> through Year 3</li>
         <li>Resume upload (PDF/DOCX)</li>
         <li><strong>PDF export</strong> of your plan</li>
-        <li>Save up to 5 personal plans</li>
-        <li>Priority Claude model on your runs</li>
-        <li>Mid-plan tweaks (re-run with edits)</li>
-        <li>Email support · 48 hrs</li>
         <li>No subscription · no renewals</li>
       </ul>
-      <button class="tier-cta" data-cta-tier="pro">Get Pro · $9.99 →</button>
+      <button class="tier-cta" data-cta-tier="one-use">Planned · US$29 a plan</button>
     </article>
 
     <article class="tier">
-      <div class="tier-name">Team</div>
+      <div class="tier-name">Library membership</div>
       <div class="tier-price">
-        <span class="cur">$</span>29
-        <div class="per">per month · cancel anytime</div>
+        <span class="cur">US$</span>39
+        <div class="per">planned · per month</div>
       </div>
-      <div class="tier-tagline">For schools, communities, career counsellors, and SMEs running multiple plans. <strong>Waitlist: $14.50/mo forever.</strong></div>
+      <div class="tier-tagline">Every app in the Library, Pinpoint included. <strong>Pay for a year, get 36 extra days.</strong></div>
       <ul class="tier-features">
-        <li>Everything in Pro</li>
-        <li>Up to <strong>5 team members</strong></li>
-        <li>Shared team dashboard</li>
-        <li>Up to 50 plans / month</li>
-        <li>Custom scenario builder</li>
-        <li>API access (rate-limited)</li>
-        <li>Direct Slack/Email to Raj</li>
-        <li>3-month break clause</li>
-        <li>White-label option (Year 1+)</li>
+        <li>Full plans, as often as you need</li>
+        <li>Save up to 5 personal plans</li>
+        <li>Mid-plan tweaks (re-run with edits)</li>
+        <li>Priority Claude model on your runs</li>
+        <li>Email support · 48 hrs</li>
+        <li>Teams: US$35 a seat, per month</li>
+        <li>Cancel any time</li>
       </ul>
-      <button class="tier-cta" data-cta-tier="team">Get Team · $29/mo →</button>
+      <button class="tier-cta" data-cta-tier="membership">Planned · US$39 a month</button>
     </article>
 
   </div>
 
-  <!-- Founder's bonus -->
-  <div class="founders-bonus">
-    <div class="icon">🎁</div>
-    <div>
-      <h4>Founder's bonus · Team tier · First 60 days</h4>
-      <p>Sign up to <strong>Team</strong> in the first 60 days and gift <strong>12 months of Pro to a friend</strong> — at zero extra cost. <em>One friend per team account. Non-transferable. Expires Aug 6, 2026.</em></p>
-    </div>
-  </div>
+  <p class="section-intro" style="margin-top:28px">These are planned prices. Nothing is on sale yet. They apply from the day the first paid app opens. They are totals, and for buyers in Australia they include GST. We do not discount. We give 10% extra instead.</p>
 </section>
 
 <!-- ═══ FAQ ═══ -->
@@ -5448,13 +5421,13 @@ body.light-mode .legal-block { background: rgba(0, 0, 0, 0.04); }
     </div>
 
     <div class="faq-card">
-      <div class="faq-card-q">How does the waitlist work?</div>
-      <div class="faq-card-a">Drop your email, get a unique code. When Pro launches (slated Aug 2026), your code locks <strong>50% off forever</strong>. First 500 only. No payment now. Cancel anytime.</div>
+      <div class="faq-card-q">How does the founding list work?</div>
+      <div class="faq-card-a">Send your email to join. If you join before the first paid app opens, you are a founding member and get <strong>10% extra on everything you buy, for life</strong>. We do not discount. No payment now.</div>
     </div>
 
     <div class="faq-card">
       <div class="faq-card-q">What's the refund policy?</div>
-      <div class="faq-card-a"><strong>Pro:</strong> 14-day refund, no questions. <strong>Team:</strong> 90-day break clause, full refund of remaining months. If it doesn't deliver value, your money is yours.</div>
+      <div class="faq-card-a"><strong>One-time purchases:</strong> 14-day refund, no questions. <strong>Membership:</strong> cancel any time, and access runs to the end of the period. If it doesn't deliver value, your money is yours.</div>
     </div>
 
     <div class="faq-card">
@@ -5474,7 +5447,7 @@ body.light-mode .legal-block { background: rgba(0, 0, 0, 0.04); }
 
     <div class="faq-card">
       <div class="faq-card-q">What if I lose internet mid-plan?</div>
-      <div class="faq-card-a">The full six-horizon plan loads in a <strong>single API call</strong> — once you see horizon one, all six are in your browser. Pro saves your last 5 plans locally for offline revisit.</div>
+      <div class="faq-card-a">The full six-horizon plan loads in a <strong>single API call</strong> — once you see horizon one, all six are in your browser. The membership saves your last 5 plans locally for offline revisit.</div>
     </div>
 
     <div class="faq-card">
@@ -5658,8 +5631,8 @@ body.light-mode .legal-block { background: rgba(0, 0, 0, 0.04); }
       <p id="aff"><strong>Affiliate disclosure.</strong> Some tool recommendations include affiliate links — each is marked <strong>"↗ aff"</strong> at the point of click. We never recommend a tool because of an affiliate kickback; recommendations are based on what fits your situation, and if the free option is the right answer we say so. Affiliate income subsidises the free tier so the core stays free.</p>
       <p><strong>Finance calculators.</strong> Any finance calculator on this site is a general information tool only, operating under the ASIC general-advice carve-out (Australia). It does not consider your personal financial circumstances and must not be relied upon for any investment decision.</p>
       <p><strong>Intellectual property &amp; third parties.</strong> Tool names, course names, and company names are trademarks of their respective owners and are referenced for identification only — no endorsement or affiliation is implied unless explicitly stated. Origin Stories are summarised from public reporting and reflect our understanding at time of writing.</p>
-      <p id="terms"><strong>Terms of use (plain language).</strong> Mindlytics Tools is provided as-is, for general information, under Australian law. The disclaimers above form part of these terms. Paid-tier refunds are as stated in Pricing (Pro 14-day; Team 90-day break clause). No scraping, reselling, or misrepresentation of the service. Formal terms ship with the Pro launch.</p>
-      <p><strong>Beta status.</strong> Mindlytics Tools is in active development. Features may change. Announced Pro / Team pricing is planned launch pricing — first 500 waitlist users lock in 50% off forever. <em>If you ever feel a feature or pricing change isn't honest, email Raj directly at raj@artigellence.com.</em></p>
+      <p id="terms"><strong>Terms of use (plain language).</strong> Mindlytics Tools is provided as-is, for general information, under Australian law. The disclaimers above form part of these terms. Paid-plan refunds are as stated in the FAQ (14-day refund on one-time purchases; a membership cancels any time). No scraping, reselling, or misrepresentation of the service. Formal terms ship with the first paid app.</p>
+      <p><strong>Beta status.</strong> Mindlytics Tools is in active development. Features may change. Announced prices are planned prices. We do not discount; founding members get 10% extra for life. <em>If you ever feel a feature or pricing change isn't honest, email Raj directly at raj@artigellence.com.</em></p>
     </div>
 
     <!-- Footer bottom -->
@@ -6072,7 +6045,7 @@ body.light-mode .legal-block { background: rgba(0, 0, 0, 0.04); }
             <span class="pp-h-num">0${i+1}</span>
             <span class="pp-h-when">${h.h}</span>
             <span class="pp-h-cash">${h.cash}</span>
-            ${locked ? '<span class="pp-h-lock">🔒 Pro</span>' : '<span class="pp-h-free">FREE</span>'}
+            ${locked ? '<span class="pp-h-lock">🔒 Paid</span>' : '<span class="pp-h-free">FREE</span>'}
           </div>
           <div class="pp-h-content">
             <div class="pp-h-do"><span class="lbl">DO</span><span class="val">${h.do}</span></div>
@@ -6110,10 +6083,10 @@ body.light-mode .legal-block { background: rgba(0, 0, 0, 0.04); }
       <div class="pp-horizons">${horizonsHtml}</div>
       <div class="pp-unlock">
         <div class="pp-unlock-head">Want horizons 3–6?</div>
-        <div class="pp-unlock-sub">Unlock the full 3-year roadmap. <strong>$9.99 one-time</strong>, or <strong>50% off forever</strong> with the waitlist.</div>
+        <div class="pp-unlock-sub">Unlock the full 3-year roadmap. Planned price: <strong>US$29 for one full plan</strong>, or <strong>US$39 a month</strong> for every app in the Library.</div>
         <div class="pp-unlock-cta">
-          <a href="#pricing" class="pp-unlock-btn primary">Unlock — $9.99</a>
-          <a href="#pricing" class="pp-unlock-btn">Join waitlist · 50% off</a>
+          <a href="#pricing" class="pp-unlock-btn primary">See planned prices</a>
+          <a href="#pricing" class="pp-unlock-btn">Join the founding list</a>
         </div>
       </div>
     `;
@@ -6123,9 +6096,9 @@ body.light-mode .legal-block { background: rgba(0, 0, 0, 0.04); }
     const note = resEl.querySelector('#ppFormatNote');
     const formatNotes = {
       text: 'Multimodal output: read it, listen to a 3-min audio brief, download a PDF, or switch it to any of 25 languages — all from the same plan.',
-      audio: '🎧 Audio brief — a 3-minute narrated walkthrough of your plan, generated on demand. Available in Pro. Great for commutes.',
-      pdf: '⬇ PDF export — a clean, shareable one-pager of all six horizons. Available in Pro / waitlist.',
-      translate: '🌐 Translate — switch the entire plan into any of 25 languages (15 world + 10 Indian), keeping the same structure. Available in Pro.'
+      audio: '🎧 Audio brief — a 3-minute narrated walkthrough of your plan, generated on demand. A paid feature, planned. Great for commutes.',
+      pdf: '⬇ PDF export — a clean, shareable one-pager of all six horizons. A paid feature, planned.',
+      translate: '🌐 Translate — switch the entire plan into any of 25 languages (15 world + 10 Indian), keeping the same structure. A paid feature, planned.'
     };
     resEl.querySelectorAll('.pp-format-btn').forEach(b => {
       b.addEventListener('click', () => {
@@ -6928,7 +6901,7 @@ body.light-mode .legal-block { background: rgba(0, 0, 0, 0.04); }
     window.open(url,'_blank','noopener');
   });}
   var wb=document.getElementById('waitlistBtn');
-  if(wb){wb.addEventListener('click',function(){mailto('Founding 500 \u2014 claim my spot','I want one of the Founding 500 spots (50% off forever).');});}
+  if(wb){wb.addEventListener('click',function(){mailto('Founding member list','Add me to the Mindlytics founding member list.');});}
 })();
 </script>
 <script>
